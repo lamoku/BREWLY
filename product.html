@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details | BREWLY</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/buttons.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/menu.js" defer></script>
+    <script src="js/order.js" defer></script>
+    <script src="js/reservation.js" defer></script>
+    <script src="js/admin.js" defer></script>
+</head>
+<body id="brewly">
+    <header class="im-header">
+    <nav class="navbar navbar-expand-lg im-navbar" aria-label="Main navigation">
+        <div class="container im-container">
+            <a class="im-brand" href="index.html" aria-label="BREWLY home"><span class="im-brand-mark" aria-hidden="true"></span>BREWLY<span class="im-brand-dot">.</span></a>
+            <button class="navbar-toggler im-nav-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse im-nav-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item im-nav-item"><a class="nav-link im-nav-link im-link-home" href="index.html">Home</a></li>
+                    <li class="nav-item im-nav-item"><a class="nav-link im-nav-link im-link-menu" href="menu.html">Menu</a></li>
+                    <li class="nav-item im-nav-item"><a class="nav-link im-nav-link im-link-reservations" href="reservation.html">Reservations</a></li>
+                    <li class="nav-item im-nav-item"><a class="nav-link im-nav-link im-link-about" href="about.html">About</a></li>
+                    <li class="nav-item dropdown im-nav-item im-dropdown">
+                        <button class="nav-link dropdown-toggle im-nav-link im-dropdown-toggle im-explore-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">Explore</button>
+                        <ul class="dropdown-menu im-dropdown-menu">
+                            <li><a class="dropdown-item im-dropdown-item" href="gallery.html">Gallery</a></li>
+                            <li><a class="dropdown-item im-dropdown-item" href="rewards.html">Rewards</a></li>
+                            <li><a class="dropdown-item im-dropdown-item" href="contact.html">Contact</a></li>
+                            <li><a class="dropdown-item im-dropdown-item" href="admin.html">Admin demo</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item im-nav-item"><a class="btn im-button ms-lg-3 im-action im-cart-button" href="order.html">Cart <span id="cartCount">0</span></a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+    <main class="container im-main im-detail im-container">
+        <div class="im-page-heading"><p class="im-eyebrow">BREWLY / PRODUCT</p><h1>Product details</h1><p>Discover the details of your selected drink or pastry.</p></div>
+        <div class="row g-4 align-items-center im-row">
+            <div class="col-md-6"><img class="img-fluid im-product-image im-fluid-image" id="productImage" src="images/espresso.jpg" alt="Espresso"></div>
+            <div class="col-md-6">
+                <h2 id="productName">Espresso</h2><p id="productDescription">A concentrated, full-bodied double shot.</p>
+                <p id="productPrice">€1.80</p>
+                <label class="form-label im-label" for="productQuantity">Quantity</label>
+                <input class="form-control mb-3 im-input" id="productQuantity" type="number" min="1" max="20" value="1">
+                <button class="btn im-button im-action im-product-add-button" id="addToCart" type="button">Add to cart</button>
+                <p id="productMessage" role="status"></p>
+                <a class="im-text-link" href="menu.html">Back to menu</a>
+            </div>
+        </div>
+    </main>
+    <footer class="im-footer"><div class="container im-container">
+    <a class="im-brand" href="index.html" aria-label="BREWLY home"><span class="im-brand-mark" aria-hidden="true"></span>BREWLY<span class="im-brand-dot">.</span></a>
+    <p>Smart Coffee Shop · Project by Ibrahim Maloku</p>
+    <ul class="nav im-nav">
+        <li class="nav-item im-nav-item"><a class="nav-link im-nav-link im-footer-link-home" href="index.html">Home</a></li>
+        <li class="nav-item im-nav-item"><a class="nav-link im-nav-link im-footer-link-menu" href="menu.html">Menu</a></li>
+        <li class="nav-item im-nav-item"><a class="nav-link im-nav-link im-footer-link-product" href="product.html">Product Details</a></li>
+        <li class="nav-item im-nav-item"><a class="nav-link im-nav-link im-footer-link-order" href="order.html">Order</a></li>
+        <li class="nav-item im-nav-item"><a class="nav-link im-nav-link im-footer-link-reservations" href="reservation.html">Reservations</a></li>
+        <li class="nav-item im-nav-item"><a class="nav-link im-nav-link im-footer-link-rewards" href="rewards.html">Rewards</a></li>
+        <li class="nav-item im-nav-item"><a class="nav-link im-nav-link im-footer-link-about" href="about.html">About</a></li>
+        <li class="nav-item im-nav-item"><a class="nav-link im-nav-link im-footer-link-gallery" href="gallery.html">Gallery</a></li>
+        <li class="nav-item im-nav-item"><a class="nav-link im-nav-link im-footer-link-contact" href="contact.html">Contact</a></li>
+        <li class="nav-item im-nav-item"><a class="nav-link im-nav-link im-footer-link-admin" href="admin.html">Admin</a></li>
+    </ul>
+</div></footer>
+</body>
+</html>
+
+
+
+
+
+
+
+

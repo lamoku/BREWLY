@@ -1,0 +1,395 @@
+/* Ngjyrat dhe fontet e përbashkëta të BREWLY. */
+:root {
+    --im-espresso: #291b18;
+    --im-dark: #1d1412;
+    --im-cream: #f8f3eb;
+    --im-paper: #fffcf7;
+    --im-muted: #685950;
+    --im-copper: #a56b49;
+    --im-gold: #d3ae78;
+    --im-line: #e2d6c6;
+    --im-serif: "Playfair Display", Georgia, serif;
+    --im-sans: "Inter", Arial, sans-serif;
+}
+
+#brewly {
+    margin: 0;
+    background: var(--im-cream);
+    color: var(--im-espresso);
+    font-family: var(--im-sans);
+    line-height: 1.6;
+}
+
+#brewly h1, #brewly h2, #brewly h3 {
+    font-family: var(--im-serif);
+    font-weight: 500;
+    letter-spacing: -0.035em;
+    line-height: 1.15;
+}
+
+#brewly a { color: var(--im-copper); }
+#brewly a:focus-visible, #brewly button:focus-visible, #brewly input:focus-visible,
+#brewly textarea:focus-visible, #brewly select:focus-visible {
+    outline: 3px solid var(--im-copper);
+    outline-offset: 3px;
+}
+
+/* Navigimi i njëjtë në të gjitha faqet. */
+.im-header {
+    background: var(--im-paper);
+    border-bottom: 1px solid var(--im-line);
+    position: relative;
+    z-index: 5;
+}
+
+.im-header .navbar { min-height: 80px; padding: 12px 0; }
+#brewly .im-brand {
+    color: var(--im-espresso);
+    display: inline-flex;
+    align-items: center;
+    font-size: 1.75rem;
+    font-weight: 700;
+    letter-spacing: -0.075em;
+    text-decoration: none;
+}
+
+.im-brand-dot { color: var(--im-copper); }
+.im-brand-mark {
+    width: 19px;
+    height: 26px;
+    border: 2px solid var(--im-copper);
+    border-radius: 55% 45% 55% 45%;
+    transform: rotate(35deg);
+    margin-right: 12px;
+    position: relative;
+}
+
+.im-brand-mark::after {
+    content: "";
+    position: absolute;
+    width: 2px;
+    height: 18px;
+    background: var(--im-copper);
+    left: 7px;
+    top: 2px;
+    transform: rotate(12deg);
+}
+
+.im-header .nav-link {
+    color: var(--im-muted);
+    font-size: 0.92rem;
+    font-weight: 600;
+    padding: 10px 14px;
+}
+
+.im-header .nav-link:hover, .im-header .nav-link.active { color: var(--im-copper); }
+.im-header .dropdown-menu {
+    background: var(--im-paper);
+    border: 1px solid var(--im-line);
+    border-radius: 12px;
+    padding: 8px;
+    box-shadow: 0 12px 28px #291b1814;
+}
+
+.im-header .dropdown-item { border-radius: 6px; color: var(--im-espresso); }
+.im-header .dropdown-item:hover { background: var(--im-cream); }
+
+/* Butonat kanë madhësi dhe ngjyra të njëjta në çdo faqe. */
+#brewly .im-button, #brewly .im-outline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 22px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 180ms ease, color 180ms ease, transform 180ms ease;
+}
+
+#brewly .im-button {
+    background: var(--im-button-bg, var(--im-espresso));
+    color: var(--im-button-text, var(--im-paper));
+    border: 1px solid var(--im-espresso);
+}
+
+#brewly .im-button:hover { background: var(--im-button-hover, #483027); color: var(--im-button-text, white); transform: translateY(-2px); }
+#brewly .im-outline { border: 1px solid var(--im-button-border, var(--im-copper)); color: var(--im-button-text, var(--im-espresso)); }
+#brewly .im-outline:hover { background: var(--im-button-hover, var(--im-espresso)); border-color: var(--im-button-hover, var(--im-espresso)); color: var(--im-button-hover-text, white); }
+
+/* Hero me fotografi, tipografi të madhe dhe detaje të arta. */
+.im-hero {
+    background: var(--im-dark);
+    color: var(--im-cream);
+    padding: clamp(40px, 6vw, 90px) 0;
+    overflow: hidden;
+    border-bottom: 3px solid var(--im-gold);
+}
+
+.im-hero .im-eyebrow { color: var(--im-gold); }
+.im-eyebrow, .im-art-caption {
+    font-family: var(--im-sans);
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}
+
+.im-eyebrow { color: var(--im-copper); margin-bottom: 18px; }
+.im-rule { width: 34px; height: 1px; background: currentColor; display: inline-block; vertical-align: middle; margin-right: 8px; }
+#brewly .im-hero-title {
+    font-size: clamp(3.2rem, 6.3vw, 6.7rem);
+    line-height: 1.02;
+    letter-spacing: -0.06em;
+    margin: 0;
+}
+
+.im-hero-title em { color: var(--im-gold); display: block; font-weight: 500; }
+.im-intro { color: #ded0c4; max-width: 430px; font-size: 1.08rem; margin: 24px 0 0; }
+#brewly .im-hero .im-button { background: var(--im-button-bg, var(--im-gold)); color: var(--im-button-text, var(--im-dark)); border-color: var(--im-button-border, var(--im-gold)); }
+#brewly .im-hero .im-button:hover { background: var(--im-button-hover, #e8c995); }
+#brewly .im-hero .im-outline { color: var(--im-button-text, var(--im-cream)); border-color: var(--im-button-border, #9c8172); }
+#brewly .im-hero .im-outline:hover { background: var(--im-button-hover, #483027); }
+
+.im-art {
+    position: relative;
+    margin: 0;
+    padding: 10px;
+    border: 1px solid #876a53;
+    border-radius: 140px 12px 12px 12px;
+    background: #33231d;
+}
+
+.im-hero-image {
+    width: 100%;
+    height: clamp(300px, 37vw, 510px);
+    object-fit: cover;
+    display: block;
+    border-radius: 130px 6px 6px 6px;
+}
+
+.im-art-caption {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    color: var(--im-gold);
+    padding: 14px 5px 4px;
+    font-size: 0.6rem;
+}
+
+/* Përmbajtja dhe kartelat. */
+.im-main { padding-top: clamp(32px, 5vw, 72px); padding-bottom: clamp(48px, 7vw, 96px); }
+.im-section { padding-top: clamp(40px, 6vw, 80px); padding-bottom: 24px; }
+.im-page-heading { padding-bottom: 26px; margin-bottom: 30px; border-bottom: 1px solid var(--im-line); }
+.im-page-heading h1 { font-size: clamp(2.5rem, 5vw, 4.8rem); margin-bottom: 12px; }
+.im-page-heading p:last-child, .im-card p:not(.im-eyebrow) { color: var(--im-muted); }
+.im-card, #brewly .im-card.card {
+    background: var(--im-paper);
+    border: 1px solid var(--im-line);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px #291b1808;
+    transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.im-card:hover { transform: translateY(-3px); box-shadow: 0 12px 24px #291b1812; }
+.im-card .card-body { padding: 22px; }
+.im-card .im-eyebrow { margin-bottom: 8px; }
+.im-product-image { width: 100%; height: 240px; object-fit: cover; }
+.im-gallery-image { height: clamp(240px, 45vw, 540px); object-fit: cover; border-radius: 12px; }
+.im-main video { border-radius: 12px; }
+.im-main form {
+    background: var(--im-paper);
+    padding: clamp(20px, 3vw, 36px);
+    border: 1px solid var(--im-line);
+    border-radius: 12px;
+}
+
+#brewly .form-control, #brewly .form-select {
+    border: 1px solid var(--im-line);
+    border-radius: 6px;
+    background: var(--im-paper);
+    color: var(--im-espresso);
+    min-height: 44px;
+}
+
+#brewly .form-label { font-weight: 600; color: var(--im-espresso); }
+#brewly .nav-tabs { border-color: var(--im-line); gap: 8px; }
+#brewly .nav-tabs .nav-link { color: var(--im-muted); border-radius: 6px 6px 0 0; }
+#brewly .nav-tabs .nav-link.active { background: var(--im-espresso); color: var(--im-paper); border-color: var(--im-espresso); }
+#brewly .table { --bs-table-bg: var(--im-paper); --bs-table-color: var(--im-espresso); --bs-table-border-color: var(--im-line); }
+#brewly .table th { color: var(--im-copper); }
+
+/* Fundi i faqes. */
+.im-footer {
+    background: var(--im-espresso);
+    color: #e1d2c4;
+    padding: 36px 0;
+    border-top: 2px solid var(--im-gold);
+}
+
+#brewly .im-footer .im-brand { color: var(--im-cream); }
+.im-footer p { margin: 10px 0 16px; font-size: 0.9rem; }
+#brewly .im-footer .nav-link { color: var(--im-nav-color, #e1d2c4); font-size: 0.85rem; padding: 5px 14px 5px 0; }
+#brewly .im-footer .nav-link:hover { color: var(--im-gold); }
+
+@media (max-width: 991px) {
+    .im-header .navbar { min-height: 68px; }
+    .im-header .navbar-collapse { padding: 12px 0; }
+    .im-header .nav-link { padding-left: 0; }
+}
+
+@media (max-width: 767px) {
+    .im-hero { padding: 36px 0; }
+    #brewly .im-hero-title { font-size: clamp(3rem, 11vw, 4.5rem); }
+    .im-art { border-radius: 80px 10px 10px 10px; }
+    .im-hero-image { border-radius: 70px 6px 6px 6px; }
+    .im-product-image { height: 210px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #brewly *, #brewly *::before, #brewly *::after { transition: none !important; }
+}
+
+/* Këto klasa lidhin elementet e Bootstrap-it me stilin e BREWLY. */
+.im-header .im-navbar { min-height: 80px; }
+.im-card .im-card-body { padding: 22px; }
+.im-label { font-weight: 600; }
+#brewly .im-input { border-color: var(--im-line); }
+#brewly .im-table { --bs-table-bg: var(--im-paper); }
+.im-home .im-section-title { font-size: clamp(2.2rem, 4vw, 3.7rem); }
+.im-home .im-section:last-child { padding-bottom: clamp(40px, 6vw, 80px); }
+.im-visit-banner {
+    background: var(--im-oat, #eae0d3);
+    border: 1px solid var(--im-line);
+    border-radius: 12px;
+    padding: clamp(24px, 4vw, 56px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.im-visit-banner p:last-child { color: var(--im-muted); margin-bottom: 0; }
+
+/* Detaje për navigimin dhe faqet me përmbajtje të veçantë. */
+#brewly .im-header .im-nav-link { color: var(--im-nav-color, var(--im-muted)); }
+#brewly .im-header .im-nav-link:hover,
+#brewly .im-header .im-nav-link.active { color: var(--im-copper); }
+.im-detail .im-product-image,
+.im-story .im-product-image,
+.im-reservations .im-product-image {
+    height: clamp(260px, 35vw, 460px);
+    border-radius: 12px;
+}
+.im-detail #productPrice { color: var(--im-copper); font-size: 1.5rem; font-weight: 600; }
+.im-rewards .im-card {
+    max-width: 620px;
+    background: var(--im-dark);
+    color: var(--im-cream);
+    border-color: var(--im-gold);
+}
+.im-rewards .im-card-body { padding: clamp(24px, 5vw, 56px); }
+.im-rewards .im-card p, .im-rewards .im-eyebrow { color: var(--im-gold); }
+.im-dashboard .im-card { border-top: 3px solid var(--im-copper); }
+.im-dashboard .table-responsive {
+    border: 1px solid var(--im-line);
+    border-radius: 10px;
+    margin-top: 16px;
+}
+.im-gallery .im-carousel { overflow: hidden; border-radius: 12px; }
+.im-order .im-card { position: sticky; top: 20px; }
+
+@media (max-width: 767px) {
+    .im-order .im-card { position: static; }
+}
+
+/* Klasat e BREWLY për strukturën dhe kontrollet e përbashkëta. */
+.im-container { width: 100%; margin-inline: auto; }
+.im-action { cursor: pointer; }
+#brewly .im-nav-toggle {
+    border: 1px solid var(--im-line);
+    border-radius: 8px;
+    padding: 8px 12px;
+}
+#brewly .im-nav-toggle:focus { box-shadow: none; }
+.im-card-image { display: block; }
+.im-main .im-input:focus {
+    border-color: var(--im-copper);
+    box-shadow: 0 0 0 3px #a56b4926;
+}
+.im-main .im-label { margin-bottom: 6px; }
+.im-main .im-table-wrap { overflow-x: auto; }
+.im-gallery .im-carousel-item { background: var(--im-oat, #eae0d3); }
+.im-main .im-action:active, .im-home .im-action:active { transform: translateY(0); }
+.im-main .im-nav-item .im-nav-link { border-width: 1px; }
+.im-home .im-card-body .im-outline { align-self: flex-start; }
+.im-home .im-card-body, .im-menu .im-card-body {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.im-home .im-card-body .im-outline, .im-menu .im-card-body .im-outline { margin-top: auto; }
+.im-home .im-section .im-row { margin-top: 8px; }
+
+/* Mesazhet dhe shporta kanë hapësirë të qartë për reagimin e përdoruesit. */
+.im-cart-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--im-line);
+}
+#brewly .im-button:disabled { opacity: 0.55; cursor: not-allowed; transform: none; }
+.im-main [role="status"]:not(:empty) {
+    margin-top: 16px;
+    padding: 12px 16px;
+    border-left: 3px solid var(--im-copper);
+    border-radius: 4px;
+    background: var(--im-paper);
+    color: var(--im-espresso);
+}
+
+/* Karta e anëtarësisë përdor sfond të errët me tekst të lexueshëm. */
+#brewly .im-rewards .im-card {
+    background: var(--im-dark);
+    color: var(--im-cream);
+    border-color: var(--im-gold);
+}
+#brewly .im-rewards .im-card h2 { color: var(--im-cream); }
+#brewly .im-rewards .im-card p { color: var(--im-gold); }
+#brewly .im-rewards .im-card .im-button {
+    background: var(--im-button-bg, var(--im-gold));
+    color: var(--im-button-text, var(--im-dark));
+    border-color: var(--im-button-border, var(--im-gold));
+}
+
+/* Videoja ruan përmasat e faqes edhe kur regjistrimi është vertikal. */
+.im-gallery .im-video {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 520px;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    background: var(--im-dark);
+}
+.im-text-link { display: inline-block; margin: 12px 0; }
+.im-table-wrap .im-table { margin-bottom: 0; }
+
+/* Filtrat qëndrojnë në një rresht në ekranet e vogla. */
+@media (max-width: 575px) {
+    #brewly .im-menu .im-tabs { flex-wrap: nowrap; gap: 0; }
+    #brewly .im-menu .im-tabs .im-nav-link {
+        font-size: 0.8rem;
+        padding: 9px 8px;
+        white-space: nowrap;
+    }
+    .im-home .im-visit-banner .im-button { width: 100%; }
+}
+
+
+

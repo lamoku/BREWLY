@@ -1,0 +1,115 @@
+
+/* Navigimi i përbashkët — Cart */
+#brewly .im-cart-button {
+    --im-button-bg: #291b18;
+    --im-button-text: #fffcf7;
+    --im-button-hover: #483027;
+}
+
+/* Home — Explore menu */s
+#brewly .im-home-menu-button {
+    --im-button-bg: #d3ae78;
+    --im-button-text: #1d1412;
+    --im-button-hover: #e8c995;
+}
+
+/* Home — Reserve a table */
+#brewly .im-home-reserve-button {
+    --im-button-border: #9c8172;
+    --im-button-text: #f8f3eb;
+    --im-button-hover: #483027;
+}
+
+/* Home — View full menu */
+#brewly .im-home-full-menu-button { --im-button-border: #a56b49; }
+
+/* Home — Reservations */
+#brewly .im-home-book-button { --im-button-bg: #291b18; }
+
+/* Menu dhe kartelat — Details për secilin produkt */
+#brewly .im-espresso-details-button { --im-button-border: #a56b49; }
+#brewly .im-cappuccino-details-button { --im-button-border: #a56b49; }
+#brewly .im-latte-details-button { --im-button-border: #a56b49; }
+#brewly .im-cold-brew-details-button { --im-button-border: #a56b49; }
+#brewly .im-sundae-details-button { --im-button-border: #a56b49; }
+
+/* Menu — ngjyra e filtrit të zgjedhur */
+#brewly .im-filter-all { --im-filter-bg: #291b18; }
+#brewly .im-filter-coffee { --im-filter-bg: #291b18; }
+#brewly .im-filter-cold { --im-filter-bg: #291b18; }
+#brewly .im-filter-dessert { --im-filter-bg: #291b18; }
+#brewly .im-menu .im-tabs .im-nav-link.active {
+    background: var(--im-filter-bg, #291b18);
+    border-color: var(--im-filter-bg, #291b18);
+}
+
+/* Product — Add to cart */
+#brewly .im-product-add-button { --im-button-bg: #291b18; }
+
+/* Order — Confirm demo order */
+#brewly .im-order-confirm-button { --im-button-bg: #291b18; }
+
+/* Order — Remove, i krijuar nga JavaScript */
+#brewly .im-cart-remove-button { --im-button-border: #a56b49; }
+
+/* Reservations — Save reservation */
+#brewly .im-reservation-save-button { --im-button-bg: #291b18; }
+
+/* Contact — Save message */
+#brewly .im-contact-save-button { --im-button-bg: #291b18; }
+
+/* Contact — Reserve a table */
+#brewly .im-contact-reserve-button { --im-button-border: #a56b49; }
+
+/* About — Visit the gallery */
+#brewly .im-about-gallery-button { --im-button-border: #a56b49; }
+
+/* Rewards — Explore menu */
+#brewly .im-rewards-menu-button {
+    --im-button-bg: #d3ae78;
+    --im-button-text: #1d1412;
+    --im-button-border: #d3ae78;
+    --im-button-hover: #e8c995;
+}
+
+/* Navigimi — butoni Explore dhe menuja në telefon */
+#brewly .im-header .im-explore-toggle { color: var(--im-nav-color, #685950); }
+#brewly .im-nav-toggle { border-color: #e2d6c6; }
+
+/* Gallery — shigjetat e fotografive */
+#brewly .im-gallery-previous, #brewly .im-gallery-next {
+    --im-gallery-control-opacity: 0.85;
+    opacity: var(--im-gallery-control-opacity);
+}
+
+/* Lidhjet e navigimit dhe footer-it.
+   --im-nav-color ndryshon ngjyrën e tekstit për lidhjen përkatëse.
+   Pa këtë vlerë përdoret ngjyra e përbashkët e navigimit. */
+#brewly .im-link-home { --im-nav-color: #685950; }
+#brewly .im-link-menu { --im-nav-color: #685950; }
+#brewly .im-link-reservations { --im-nav-color: #685950; }
+#brewly .im-link-about { --im-nav-color: #685950; }
+
+/* Lidhjet shtesë në Explore */
+#brewly .im-link-gallery { --im-nav-color: #685950; }
+#brewly .im-link-rewards { --im-nav-color: #685950; }
+#brewly .im-link-contact { --im-nav-color: #685950; }
+#brewly .im-link-admin { --im-nav-color: #685950; }
+
+/* Lidhjet e tjera në footer */
+#brewly .im-link-product { --im-nav-color: #e1d2c4; }
+#brewly .im-link-order { --im-nav-color: #e1d2c4; }
+
+
+
+/* Footer — ngjyra e secilës lidhje në fund të faqes */
+#brewly .im-footer-link-home { --im-nav-color: #e1d2c4; }
+#brewly .im-footer-link-menu { --im-nav-color: #e1d2c4; }
+#brewly .im-footer-link-product { --im-nav-color: #e1d2c4; }
+#brewly .im-footer-link-order { --im-nav-color: #e1d2c4; }
+#brewly .im-footer-link-reservations { --im-nav-color: #e1d2c4; }
+#brewly .im-footer-link-rewards { --im-nav-color: #e1d2c4; }
+#brewly .im-footer-link-about { --im-nav-color: #e1d2c4; }
+#brewly .im-footer-link-gallery { --im-nav-color: #e1d2c4; }
+#brewly .im-footer-link-contact { --im-nav-color: #e1d2c4; }
+#brewly .im-footer-link-admin { --im-nav-color: #e1d2c4; }
