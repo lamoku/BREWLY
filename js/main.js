@@ -1,4 +1,3 @@
-/* Të dhënat e përbashkëta për demonstrimin lokal të BREWLY. */
 window.Brewly = {
     // Këtu ndryshohen emrat, çmimet dhe fotot në faqen e detajeve.
     // Për çmimet e kartelave ndrysho edhe tekstin në index.html, menu.html ose gallery.html.
@@ -45,5 +44,4 @@ document.addEventListener("DOMContentLoaded", () => {
         form.reset();
     });
 });
-
 
