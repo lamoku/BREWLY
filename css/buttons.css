@@ -113,3 +113,15 @@
 #brewly .im-footer-link-gallery { --im-nav-color: #e1d2c4; }
 #brewly .im-footer-link-contact { --im-nav-color: #e1d2c4; }
 #brewly .im-footer-link-admin { --im-nav-color: #e1d2c4; }
+
+/* Butonat e produkteve të reja — ngjyra e vijës */
+#brewly .im-macchiato-details-button { --im-button-border: #a56b49; }
+#brewly .im-mocha-details-button { --im-button-border: #a56b49; }
+#brewly .im-iced-latte-details-button { --im-button-border: #a56b49; }
+#brewly .im-lemonade-details-button { --im-button-border: #a56b49; }
+#brewly .im-iced-tea-details-button { --im-button-border: #a56b49; }
+#brewly .im-mango-smoothie-details-button { --im-button-border: #a56b49; }
+#brewly .im-cheesecake-details-button { --im-button-border: #a56b49; }
+#brewly .im-tiramisu-details-button { --im-button-border: #a56b49; }
+#brewly .im-brownie-details-button { --im-button-border: #a56b49; }
+#brewly .im-chocolate-cake-details-button { --im-button-border: #a56b49; }

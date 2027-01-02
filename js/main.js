@@ -6,6 +6,16 @@ window.Brewly = {
         cappuccino: { name: "Cappuccino", price: 2.8, image: "cappuccino.jpg", description: "Espresso with silky milk and a soft foam crown." },
         latte: { name: "House Latte", price: 3.2, image: "latte.jpg", description: "A smooth espresso and steamed milk pairing." },
         "cold-brew": { name: "Cold Brew", price: 3.5, image: "cold-brew.jpg", description: "Slow-steeped coffee served over ice." },
+        "macchiato": { name: "Macchiato", price: 2.2, image: "macchiato.jpg", description: "Espresso marked with a little steamed milk." },
+        "mocha": { name: "Caffè Mocha", price: 3.6, image: "mocha.jpg", description: "Espresso, chocolate and steamed milk." },
+        "iced-latte": { name: "Iced Latte", price: 3.5, image: "iced-latte.jpg", description: "Espresso and chilled milk served over ice." },
+        "lemonade": { name: "Lemonade", price: 2.8, image: "lemonade.jpg", description: "Fresh lemon juice with chilled water." },
+        "iced-tea": { name: "Iced Tea", price: 2.9, image: "iced-tea.jpg", description: "Brewed tea served over ice with lemon." },
+        "mango-smoothie": { name: "Mango Smoothie", price: 3.8, image: "mango-smoothie.jpg", description: "Blended mango and milk served chilled." },
+        "cheesecake": { name: "Cheesecake", price: 4.2, image: "cheesecake.jpg", description: "Creamy cheesecake on a biscuit base." },
+        "tiramisu": { name: "Tiramisu", price: 4.5, image: "tiramisu.jpg", description: "Layers of coffee, mascarpone and cocoa." },
+        "brownie": { name: "Chocolate Brownie", price: 2.9, image: "brownie.jpg", description: "A rich chocolate brownie." },
+        "chocolate-cake": { name: "Chocolate Cake", price: 4.2, image: "chocolate-cake.jpg", description: "Chocolate sponge with a smooth topping." },
         pastry: { name: "Caramel Sundae", price: 2.4, image: "pastry.jpg", description: "Vanilla ice cream finished with caramel." }
     },
     // Lexojmë listat e ruajtura në këtë shfletues.
